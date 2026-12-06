@@ -1,16 +1,19 @@
-## Hi there 👋
+# Kodgrid
 
-<!--
-**kodgrid/kodgrid** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Websites, web apps and ready-made templates for businesses.
 
-Here are some ideas to get you started:
+**What we build**
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- Business and company websites
+- E-commerce stores
+- Dashboards and admin panels
+- Ready-made website templates
+
+**Links**
+
+- Website: [kodgrid-site.vercel.app](https://kodgrid-site.vercel.app/)
+- Templates store: [payhip.com/kodgrid](https://payhip.com/kodgrid)
+- X: [@kodgrid](https://x.com/kodgrid)
+- YouTube: [Kodgrid Code](https://www.youtube.com/@KodgridCode)
+
+We work remotely with clients worldwide. Get in touch through the site.
